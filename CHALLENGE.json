@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1",
+  "schema_note": "Project-specific metadata; not a registered standard.",
+  "title": "From Neural Plasticity to Durable Memory",
+  "url": "https://github.com/grox77/modular-biological-memory",
+  "status": "untested_hypothesis",
+  "original_results": false,
+  "question": "Can modular organization, particularly directed hierarchical information flow inspired by cortical columns, enable persistent experience-dependent changes in cultured neural networks to support directly retrievable task memory across days or longer?",
+  "variables": [
+    "modularity",
+    "inter-module directionality",
+    "feedback",
+    "retention interval"
+  ],
+  "outcomes": [
+    "acquisition",
+    "delayed recall before retraining",
+    "relearning savings",
+    "persistent plasticity",
+    "task specificity"
+  ],
+  "suggested_retention_hours": [
+    24,
+    72,
+    168
+  ],
+  "tasks": [
+    "literature review including counterevidence",
+    "public dataset suitability assessment",
+    "plastic spiking-network simulation",
+    "controlled biological validation"
+  ],
+  "controls": [
+    "fixed encoding and readout",
+    "digital-memory controls",
+    "matched resources and stimulation",
+    "maturation and viability",
+    "independent biological replicates"
+  ],
+  "interpretation": {
+    "support": "Improved delayed task-specific recall with evidence linking it to persistent training-related dynamics.",
+    "partial_support": "Improved retention without evidence linking it to persistent plasticity.",
+    "against": "Adequately powered matched comparisons with acquisition but no meaningful retention benefit.",
+    "inconclusive": "Failed acquisition, confounding, or inadequate precision."
+  },
+  "references": [
+    "https://doi.org/10.1016/j.neuron.2022.09.001",
+    "https://doi.org/10.1101/2025.03.15.641656",
+    "https://doi.org/10.1002/admt.202400894",
+    "https://doi.org/10.1073/pnas.2521560123"
+  ],
+  "license": "CC0-1.0",
+  "authorship_required": false,
+  "proposer_participation_required": false
+}

@@ -1,0 +1,17 @@
+# From Neural Plasticity to Durable Memory
+
+> An open, untested scientific hypothesis about modular and directed hierarchical organization in cultured biological neural networks and delayed task recall. No original experimental or simulation results are presented.
+
+The central question is whether network organization can allow persistent experience-dependent neural dynamics to support directly retrievable task memory across days or longer. Distinguish acquisition, recall before retraining, relearning savings and persistent plasticity. Multiple MEAs are a reference implementation, not a requirement. Independent investigation and negative results are welcome; authorship is not requested.
+
+## Primary documents
+- [English challenge](https://github.com/grox77/modular-biological-memory/blob/main/README.md): Hypothesis, scientific motivation, experimental comparisons and falsification criteria.
+- [Chinese challenge](https://github.com/grox77/modular-biological-memory/blob/main/README.zh-CN.md): Chinese version.
+- [References and evidence](https://github.com/grox77/modular-biological-memory/blob/main/REFERENCES.md): Selected literature and limitations.
+- [Research-agent guide](https://github.com/grox77/modular-biological-memory/blob/main/AGENTS.md): Optional independent research tasks and evaluation principles.
+- [Structured challenge](https://github.com/grox77/modular-biological-memory/blob/main/CHALLENGE.json): Project-specific machine-readable metadata.
+- [License](https://github.com/grox77/modular-biological-memory/blob/main/LICENSE): CC0 1.0 for original materials.
+
+## Optional
+- [Discussion](https://github.com/grox77/modular-biological-memory/discussions): Public scientific discussion.
+- [Related dataset](https://zenodo.org/records/18654317): Prior modular-network research; suitability for delayed recall analysis must be checked.
